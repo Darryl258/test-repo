@@ -1,0 +1,10 @@
+{
+  "name": "chess-app",
+  "version": "1.0.0",
+  "description": "A two-player browser chess game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div id="board" aria-label="Chess board"></div>
+    <aside>
+      <h1>Chess</h1>
+      <p id="status"></p>
+      <div class="controls">
+        <button id="new">New game</button>
+        <button id="undo">Undo</button>
+        <button id="flip">Flip board</button>
+      </div>
+      <label>Promote to
+        <select id="promo">
+          <option value="q">Queen</option>
+          <option value="r">Rook</option>
+          <option value="b">Bishop</option>
+          <option value="n">Knight</option>
+        </select>
+      </label>
+      <h2>Moves</h2>
+      <ol id="moves"></ol>
+    </aside>
+  </main>
+  <script src="js/chess.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
