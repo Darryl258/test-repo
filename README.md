@@ -18,5 +18,5 @@ Then open http://localhost:3000. You can also open `public/index.html` directly 
 
 This repository is a **test fixture for GitGuardian secret detection**. It deliberately contains
 hard-coded credentials in `config/settings.js`, `.env` and `deploy/id_rsa`. Every one of them was
-randomly generated (database password, JWT signing secret and an
+randomly generated (database password and an
 RSA private key) and is **fake**: none grant access to any service.

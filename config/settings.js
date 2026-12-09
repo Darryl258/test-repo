@@ -11,6 +11,7 @@ module.exports = {
   },
 
   session: {
-    jwtSecret: '244dd572412a565c0bb769787758b31684d6a43c31ba094a02244e754e727332',
+    // Rotated: the old hard-coded secret was revoked. Set JWT_SECRET in the environment.
+    jwtSecret: process.env.JWT_SECRET,
   },
 };
